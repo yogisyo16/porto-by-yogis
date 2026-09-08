@@ -10,7 +10,7 @@ export default function Home() {
     <main className="flex flex-col items-center justify-center flex-1">
       <div className="flex flex-col items-center">
         <h1 className="text-4xl text-center gap-4">
-          Yogiswara Adinugraha Pramudita
+          Yogiswara Adinugraha Pramudita Cihuyyyyy
         </h1>
         <h2 className="text-2xl text-gray-400 text-center">
           Full-Stack Developer
